@@ -10,6 +10,7 @@ List of commercial and open source OPC UA Clients
 | Kepware            | OPC UA Client Driver | Windows      | 💰 | ❌ | http://bit.ly/KepwareOpcUa      | ???                 |
 | Node OPC UA        | OPC UA Commander     | All (JS)     | 🛠️ | ❌ | http://bit.ly/NodeOpcUaClient   | 0.39.0 (2024-08-09) |
 | Matrikon           | OPC UA Explorer      | Windows/Linux| 🆓 | ❌ | http://bit.ly/Matrikon          | 2.3.2  (2024-10-07) |
+| Integration Objects| OPC UA Client        | Windows      | 🆓 | ❌ | https://integrationobjects.com/sioth-opc/sioth-opc-unified-architecture/opc-ua-client | 1.4.0               |
 
 ECC: Elliptic Curve Cryptography (OPC UA - 1.05)
 
